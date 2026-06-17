@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>Simple Quiz</h1>
+    <h3 id="timer">Time Left: 10</h3>
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+    <h2 id="question">Question comes here</h2>
+
+    <div class="options">
+        <button class="option" onclick="checkAnswer(0)">Option 1</button>
+        <button class="option" onclick="checkAnswer(1)">Option 2</button>
+        <button class="option" onclick="checkAnswer(2)">Option 3</button>
+        <button class="option" onclick="checkAnswer(3)">Option 4</button>
+        <button onclick="toggleDarkMode()">Dark Mode</button>
+        <audio id="correctSound" src="correct.mp3"></audio>
+
+        <audio id="wrongSound" src="wrong.mp3"></audio>
+        <button onclick="restartQuiz()">Restart Quiz</button>
+    </div>
+
+    <p id="result"></p>
+    <h3 id="highScore"></h3>
+
+    <button id="nextBtn" onclick="nextQuestion()">Next Question</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
